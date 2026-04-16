@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ADHD 中文网页阅读器</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <h1>ADHD 中文网页阅读器</h1>
+      <form id="reader-form">
+        <input id="url-input" name="url" type="url" placeholder="粘贴文章链接（https://...）" required />
+        <button type="submit">开始阅读</button>
+      </form>
+      <p id="error" role="alert"></p>
+      <section id="reader" hidden>
+        <h2 id="article-title"></h2>
+        <div class="controls">
+          <button id="mode-toggle" type="button">切换分块模式 (F)</button>
+          <span id="progress"></span>
+        </div>
+        <article id="focus-content"></article>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
